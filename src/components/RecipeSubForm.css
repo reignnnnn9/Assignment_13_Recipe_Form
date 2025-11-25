@@ -1,0 +1,21 @@
+.container {
+    border: double rgb(17, 207, 255);
+    border-radius: 15px;
+    padding: 20px;
+    width: 50vh;
+}
+
+.ingredient-row {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.ingredient-section {
+    padding: 10px;
+}
+
+.error {
+    color: red;
+    font-size: 0.8rem;
+}
